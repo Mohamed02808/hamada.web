@@ -3,13 +3,13 @@
 const links = [
   {
     name: "Instagram",
-    url: "https://www.instagram.com/mohamed.__.2007__?igsh=MWE2NXEzaXhkamxheA==",
+    url: "https://www.instagram.com/sir._7mo?igsh=MWE2NXEzaXhkamxheA==",
     icon: "fab fa-instagram",
   },
 
   {
     name: "Whatsapp",
-    url: "https://wa.me/201227854044",
+    url: "https://wa.me/sir.7MO",
     icon: "fab fa-whatsapp",
   },
 
@@ -27,21 +27,28 @@ const links = [
 
   {
     name: "Telegram",
-    url: "https://t.me/Just_M_2007",
+    url: "https://t.me/sir_7MO",
     icon: "fab fa-telegram",
   },
 
   {
     name: "YouTube",
-    url: "https://www.youtube.com/@Mohamed_Ahmed_2007",
+    url: "https://www.youtube.com/@sir.7MO",
     icon: "fab fa-youtube",
   },
 
   {
     name: "Twitter_X",
-    url: "https://x.com/2_F5AMA",
+    url: "https://x.com/sir_7MO_",
     icon: "fab fa-x-twitter",
   },
+
+  {
+    name: "Behance",
+    url: "https://www.behance.net/mohamedahmed707",
+    icon: "fab fa-behance",
+  },
+
 ];
 
 const container = document.getElementById("links");
